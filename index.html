@@ -2,11 +2,77 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./src/assets/logo.jpeg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Register for the AlphaMaster mathematics championship. Daily quizzes, leaderboards, and rewards." />
-<meta name="keywords" content="AlphaMaster, MathBook app, naavicedutech, Mathematics Championship Tamil Nadu, Online Quiz" />
-    <title>ALPHA MASTER</title>
+
+    <!-- Favicon (prefer moving logo.jpeg to /public/logo.jpeg for reliable prod builds) -->
+    <link rel="icon" type="image/jpeg" href="/logo.jpeg" />
+    <link rel="apple-touch-icon" href="/logo.jpeg" />
+
+    <!-- Primary SEO -->
+    <title>AlphaMaster 2027 | National Mathematics Championship — Mathbook</title>
+    <meta
+      name="description"
+      content="Official portal for AlphaMaster 2027 National Mathematics Championship by Mathbook & Naavic Edutech Private Limited. 4 rounds, 30,000 points eligibility, Namakkal Round 3, and Grand Finale on 22 December 2027."
+    />
+    <meta
+      name="keywords"
+      content="AlphaMaster, AlphaMaster 2027, Mathbook, Mathbook App, Naavic Edutech, National Mathematics Championship, Math Quiz India, Namakkal Math Championship, www.alphamaster.in"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Naavic Edutech Private Limited" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://www.alphamaster.in/" />
+
+    <!-- Open Graph (Social & Search Preview) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AlphaMaster 2027" />
+    <meta property="og:url" content="https://www.alphamaster.in/" />
+    <meta property="og:title" content="AlphaMaster 2027 | National Mathematics Championship" />
+    <meta
+      property="og:description"
+      content="4 competitive rounds, 30,000 Premium Points eligibility, Round 3 in Namakkal, and Grand Finale on 22 December 2027. Presented by Mathbook."
+    />
+    <meta property="og:image" content="https://www.alphamaster.in/logo.jpeg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AlphaMaster 2027 | National Mathematics Championship" />
+    <meta
+      name="twitter:description"
+      content="Official event announcement, eligibility, schedule, and registration details for AlphaMaster 2027."
+    />
+    <meta name="twitter:image" content="https://www.alphamaster.in/logo.jpeg" />
+
+    <!-- Structured Data (JSON-LD) for Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "AlphaMaster 2027 — National Mathematics Championship",
+        "startDate": "2027-12-05",
+        "endDate": "2027-12-22",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Namakkal",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Namakkal",
+            "addressRegion": "TN",
+            "addressCountry": "IN"
+          }
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "Naavic Edutech Private Limited",
+          "url": "https://www.mathbook.in"
+        },
+        "url": "https://www.alphamaster.in/",
+        "description": "National-level mathematics championship presented by Mathbook App with four rounds culminating on National Mathematics Day."
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
