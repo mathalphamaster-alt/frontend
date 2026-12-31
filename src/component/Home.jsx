@@ -328,7 +328,7 @@ export default function Home() {
                   </text>
                   <text x="390" y="90" textAnchor="middle" fill="#15803d" fontSize="15.5" fontWeight="800">
                     {isTa
-                      ? 'இறுதிப்போட்டி: 22 டிசம்பர் 2027 • அதிகபட்சம் ₹10,00,000 நிதியுதவி'
+                      ? 'GRAND FINALE: 22 DEC 2027 • Upto ₹10,00,000 SPONSORSHIP'
                       : 'GRAND FINALE: 22 DEC 2027 • Upto ₹10,00,000 SPONSORSHIP'}
                   </text>
 
